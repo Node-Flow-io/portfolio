@@ -21,7 +21,7 @@
 - `style.css`: التصميم كله، والألوان متجمعة في أول الملف (`:root`).
 - `script.js`: قائمة الموبايل، فورم التواصل، وروابط التواصل.
 - `sitemap.xml` و `robots.txt`: عشان جوجل يلاقي كل الصفحات.
-- `docs/`: خطط الشغل (`WORKSTREAMS.md`) وخطة الفريلانس (`FREELANCE-ROADMAP.md`).
+- `docs/`: خطط الشغل (`WORKSTREAMS.md`)، خطة الفريلانس (`FREELANCE-ROADMAP.md`)، وخطة التعلم Full Stack (`FULLSTACK-ROADMAP.md`).
 
 ## التشغيل محلياً
 
