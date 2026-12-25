@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تواصل معي | أحمد صبري</title>
+    <meta name="description" content="ابعت تفاصيل مشروع موقعك واحصل على خطة وعرض سعر خلال 24 ساعة.">
+    <link rel="canonical" href="https://node-flow-io.github.io/portfolio/contact.html">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="ar_EG">
+    <meta property="og:title" content="تواصل معي | أحمد صبري">
+    <meta property="og:description" content="ابعت تفاصيل مشروع موقعك واحصل على خطة وعرض سعر خلال 24 ساعة.">
+    <meta property="og:url" content="https://node-flow-io.github.io/portfolio/contact.html">
+    <meta name="theme-color" content="#0f172a">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">تخطَّ إلى المحتوى</a>
+
+    <header class="site-header">
+        <nav class="container nav" aria-label="القائمة الرئيسية">
+            <a class="logo" href="index.html">أحمد صبري</a>
+            <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="فتح القائمة">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="services.html">خدماتي</a></li>
+                <li><a href="projects.html">أعمالي</a></li>
+                <li><a href="about.html">من أنا</a></li>
+                <li><a href="contact.html" aria-current="page">تواصل معي</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main">
+        <section class="page-head">
+            <div class="container">
+                <h1>تواصل معي</h1>
+                <p class="lead">ابعتلي فكرة مشروعك، وهرد عليك خلال 24 ساعة.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container contact-grid">
+                <form class="card contact-form" data-contact-form>
+                    <label for="name">الاسم</label>
+                    <input id="name" name="name" required autocomplete="name">
+
+                    <label for="type">نوع الموقع</label>
+                    <select id="type" name="type">
+                        <option>صفحة هبوط</option>
+                        <option>موقع شركة أو نشاط</option>
+                        <option>بورتفوليو شخصي</option>
+                        <option>تطوير موقع حالي</option>
+                        <option>حاجة تانية</option>
+                    </select>
+
+                    <label for="message">تفاصيل المشروع</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+
+                    <button class="btn" type="submit">ابعت على واتساب</button>
+                    <p class="form-note" data-form-note hidden>لسه مفيش رقم واتساب متسجّل. استخدم وسائل التواصل اللي جنبك.</p>
+                </form>
+
+                <div class="card">
+                    <h2>وسائل التواصل</h2>
+                    <div class="contact-list" data-contact-links></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div>
+                <p class="logo">أحمد صبري</p>
+                <p>تصميم وبرمجة مواقع سريعة ومتجاوبة للأفراد والشركات الصغيرة.</p>
+            </div>
+            <ul class="footer-links">
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="services.html">خدماتي</a></li>
+                <li><a href="projects.html">أعمالي</a></li>
+                <li><a href="about.html">من أنا</a></li>
+                <li><a href="contact.html" aria-current="page">تواصل معي</a></li>
+            </ul>
+            <div class="social" data-contact-links></div>
+        </div>
+        <p class="copyright">© <span data-year>2026</span> أحمد صبري. جميع الحقوق محفوظة.</p>
+    </footer>
+
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
