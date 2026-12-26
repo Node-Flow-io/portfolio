@@ -3,63 +3,131 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>أحمد صبري | مطور ويب</title>
-    <!-- هنا بنربط ملف التصميم بتاعنا -->
+    <title>أحمد صبري | تصميم وبرمجة مواقع احترافية</title>
+    <meta name="description" content="Full Stack Developer: تصميم وبرمجة مواقع سريعة ومتجاوبة وجاهزة لجوجل للأفراد والشركات الصغيرة.">
+    <link rel="canonical" href="https://node-flow-io.github.io/portfolio/">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="ar_EG">
+    <meta property="og:title" content="أحمد صبري | تصميم وبرمجة مواقع احترافية">
+    <meta property="og:description" content="Full Stack Developer: تصميم وبرمجة مواقع سريعة ومتجاوبة وجاهزة لجوجل للأفراد والشركات الصغيرة.">
+    <meta property="og:url" content="https://node-flow-io.github.io/portfolio/">
+    <meta name="theme-color" content="#0f172a">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <a class="skip-link" href="#main">تخطَّ إلى المحتوى</a>
 
-    <!-- 1. شريط التنقل (Navbar) -->
-    <header>
-        <nav>
-            <div class="logo">أحمد صبري</div>
-            <ul class="nav-links">
-                <li><a href="#home">الرئيسية</a></li>
-                <li><a href="#skills">مهاراتي</a></li>
-                <li><a href="#projects">مشاريعي</a></li>
-                <li><a href="#contact">تواصل معي</a></li>
+    <header class="site-header">
+        <nav class="container nav" aria-label="القائمة الرئيسية">
+            <a class="logo" href="index.html">أحمد صبري</a>
+            <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="فتح القائمة">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html" aria-current="page">الرئيسية</a></li>
+                <li><a href="services.html">خدماتي</a></li>
+                <li><a href="projects.html">أعمالي</a></li>
+                <li><a href="about.html">من أنا</a></li>
+                <li><a href="contact.html">تواصل معي</a></li>
             </ul>
         </nav>
     </header>
 
-    <!-- 2. القسم الرئيسي (Hero Section) -->
-    <section id="home" class="hero">
-        <h1>مرحباً، أنا <span class="highlight">أحمد صبري</span></h1>
-        <h2>مطور ويب طموح (Full Stack Developer)</h2>
-        <p>أقوم ببناء مواقع ويب حديثة ومتجاوبة. بدأت رحلتي في عالم البرمجة من الصفر، وأسعى دائماً للتعلم والتطوير.</p>
-        <a href="#projects" class="btn">شاهد مشاريعي</a>
-    </section>
-
-    <!-- 3. قسم المهارات (Skills) -->
-    <section id="skills" class="skills-section">
-        <h2>مهاراتي</h2>
-        <div class="skills-container">
-            <div class="skill-card">HTML5</div>
-            <div class="skill-card">CSS3</div>
-            <div class="skill-card">JavaScript</div>
-            <div class="skill-card">Git & GitHub</div>
-        </div>
-    </section>
-
-    <!-- 4. قسم المشاريع (Projects) -->
-    <section id="projects" class="projects-section">
-        <h2>أحدث المشاريع</h2>
-        <div class="projects-container">
-            <div class="project-card">
-                <h3>مشروعي الأول</h3>
-                <p>صفحة ويب بسيطة تحتوي على تفاعل باستخدام JavaScript.</p>
-                <a href="https://github.com/Node-Flow-io/my-first-project" target="_blank">رابط الكود على GitHub</a>
+    <main id="main">
+        <section class="hero">
+            <div class="container">
+                <p class="eyebrow">Full Stack Developer · مطور ويب متكامل</p>
+                <h1>مواقع احترافية <span class="highlight">بتجيبلك عملاء</span></h1>
+                <p class="lead">أنا أحمد صبري، بصمم وبرمج مواقع سريعة ومتجاوبة مع الموبايل وجاهزة لجوجل، من الفكرة لحد ما الموقع يبقى أونلاين.</p>
+                <div class="hero-actions">
+                    <a class="btn" href="contact.html">اطلب موقعك</a>
+                    <a class="btn btn-outline" href="projects.html">شوف أعمالي</a>
+                </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- 5. تذييل الصفحة (Footer / Contact) -->
-    <footer id="contact">
-        <p>تواصل معي عبر البريد الإلكتروني: ahmed@example.com</p>
-        <p>© 2026 أحمد صبري. جميع الحقوق محفوظة.</p>
+        <section class="section">
+            <div class="container">
+                <h2 class="section-title">إزاي أقدر أساعدك</h2>
+                <div class="grid">
+                <article class="card">
+                    <h3>صفحات الهبوط (Landing Pages)</h3>
+                    <p>صفحة واحدة مصممة عشان تحوّل الزائر لعميل: لحملات الإعلانات، إطلاق منتج، أو عرض خدمة.</p>
+                </article>
+                <article class="card">
+                    <h3>مواقع الشركات والأنشطة الصغيرة</h3>
+                    <p>موقع تعريفي متكامل: الرئيسية، الخدمات، من نحن، معرض الأعمال، وصفحة تواصل.</p>
+                </article>
+                <article class="card">
+                    <h3>مواقع البورتفوليو الشخصية</h3>
+                    <p>موقع يعرض شغلك ومهاراتك بشكل احترافي لأصحاب المهن والمستقلين.</p>
+                </article>
+                </div>
+                <p class="center"><a class="link-more" href="services.html">كل الخدمات ←</a></p>
+            </div>
+        </section>
+
+        <section class="section alt">
+            <div class="container">
+                <h2 class="section-title">أحدث الأعمال</h2>
+                <div class="grid">
+                <article class="card project">
+                    <p class="tag">HTML · CSS · JavaScript</p>
+                    <h3>مشروعي الأول</h3>
+                    <p>صفحة ويب بسيطة تحتوي على تفاعل باستخدام JavaScript.</p>
+                    <div class="card-links">
+                        <a href="https://github.com/Node-Flow-io/my-first-project" target="_blank" rel="noopener">الكود على GitHub</a>
+                    </div>
+                </article>
+                </div>
+                <p class="center"><a class="link-more" href="projects.html">كل الأعمال ←</a></p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <h2 class="section-title">خطوات الشغل معايا</h2>
+                <ol class="steps">
+                <li class="step"><h3>1. فهم المشروع</h3><p>نتكلم عن هدف الموقع، جمهورك، والمحتوى المطلوب.</p></li>
+                <li class="step"><h3>2. الهيكل والتصميم</h3><p>خريطة للصفحات وشكل مبدئي توافق عليه قبل البرمجة.</p></li>
+                <li class="step"><h3>3. البرمجة</h3><p>كود نظيف، متجاوب مع الموبايل، وسريع في التحميل.</p></li>
+                <li class="step"><h3>4. المراجعة والتسليم</h3><p>تجربة على كل الشاشات، تعديلاتك، ثم رفع الموقع على الدومين.</p></li>
+                </ol>
+            </div>
+        </section>
+
+        <section class="section cta">
+            <div class="container cta-box">
+                <h2>عندك فكرة موقع؟</h2>
+                <p>ابعتلي تفاصيلها، وهرد عليك بخطة واضحة ومدة تنفيذ وعرض سعر خلال 24 ساعة.</p>
+                <a class="btn" href="contact.html">ابدأ مشروعك</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div>
+                <p class="logo">أحمد صبري</p>
+                <p>تصميم وبرمجة مواقع سريعة ومتجاوبة للأفراد والشركات الصغيرة.</p>
+            </div>
+            <ul class="footer-links">
+                <li><a href="index.html" aria-current="page">الرئيسية</a></li>
+                <li><a href="services.html">خدماتي</a></li>
+                <li><a href="projects.html">أعمالي</a></li>
+                <li><a href="about.html">من أنا</a></li>
+                <li><a href="contact.html">تواصل معي</a></li>
+            </ul>
+            <div class="social" data-contact-links></div>
+        </div>
+        <p class="copyright">© <span data-year>2026</span> أحمد صبري. جميع الحقوق محفوظة.</p>
     </footer>
 
-    <!-- هنا بنربط ملف الجافاسكريبت -->
+    <script src="config.js"></script>
     <script src="script.js"></script>
 </body>
 </html>
