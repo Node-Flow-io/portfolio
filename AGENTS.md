@@ -26,5 +26,4 @@ Static Arabic (RTL) portfolio: HTML, CSS, vanilla JS. No build step.
 
 ## Open items
 - Enable GitHub Pages (Settings → Pages → `main`) and submit the sitemap to Google Search Console.
-- Add a "Live Demo" link to the Secure Auth card.
 - Fill `config.js` with real contact details.

@@ -167,7 +167,9 @@ img { max-width: 100%; display: block; }
 
 .tag { font-size: 14px; margin-bottom: 8px; }
 
-.card-links { display: flex; gap: 16px; margin-top: 16px; }
+.card-links { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 16px; }
+
+.card-links a { white-space: nowrap; }
 
 .card-links a, .link-more { font-weight: 700; text-decoration: none; }
 
