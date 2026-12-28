@@ -1,10 +1,10 @@
 // ملف الإعدادات: غيّر بياناتك هنا مرة واحدة، وهتظهر في كل صفحات الموقع.
 // أي قيمة فاضية "" مش هتظهر في الموقع خالص.
 const SITE = {
-    email: "",      // TODO: الإيميل الحقيقي، مثال: "name@gmail.com"
-    whatsapp: "",   // TODO: رقم واتساب بالصيغة الدولية من غير + ولا مسافات، مثال: "201xxxxxxxxx"
+    email: "",      // TODO: إيميل احترافي (هيتعمل قريب)
+    whatsapp: "201140147711",
     github: "https://github.com/Node-Flow-io",
-    linkedin: "",   // TODO: رابط بروفايل LinkedIn
+    linkedin: "https://www.linkedin.com/in/ahmed-sabry-p7/",
     mostaql: "",    // TODO: رابط بروفايلك على مستقل
     upwork: "",     // TODO: رابط بروفايلك على Upwork
 };
