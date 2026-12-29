@@ -23,7 +23,14 @@ Internal links are relative, so the site works on any host. Only `canonical`, `o
 6. Add the other variables from README → Contact System.
 7. After it is live: submit `sitemap.xml` in Google Search Console.
 
-## Professional email with Cloudflare Email Routing
+## Professional email: two free options (undecided)
+- **Option A: Hostinger free business email** on `@aivorai.tech` (offered on the Hostinger domain page, not activated).
+  Activate it in Hostinger, then copy the MX and SPF (TXT) records Hostinger shows into Cloudflare DNS (DNS is on Cloudflare).
+  Gives a real mailbox: send and receive from Hostinger webmail or Gmail/Outlook.
+- **Option B: Cloudflare Email Routing** (below): forwards to your Gmail; sending needs Resend SMTP.
+- Use one option only: both set MX records and would conflict.
+
+### Option B: Cloudflare Email Routing
 Email Routing does **not** work on `workers.dev`, `github.io` or `vercel.app`, but `aivorai.tech` is already
 on Cloudflare, so it works there. Before enabling, check existing MX records in Cloudflare DNS.
 
