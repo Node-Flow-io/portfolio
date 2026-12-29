@@ -20,10 +20,14 @@ Static Arabic (RTL) portfolio: HTML, CSS, vanilla JS. No build step.
 - Contact links live in `config.js` (empty values are hidden). Still empty: email, WhatsApp, LinkedIn.
 - SEO: `sitemap.xml`, `robots.txt`, canonical URLs assume GitHub Pages at `https://node-flow-io.github.io/portfolio/`.
 - Plans: `docs/FREELANCE-ROADMAP.md`, `docs/FULLSTACK-ROADMAP.md`.
+- Hosting and email: `docs/HOSTING-AND-EMAIL.md`. Profile texts: `docs/PROFILE-TEXTS.md`.
+- No custom domain yet. The build sets absolute URLs from `SITE_URL`; internal links are relative.
+- Contact form needs Cloudflare (Worker + Turnstile + Resend). Branch `dev/secure-contact-system` merges together with the move to Cloudflare.
 
 ## Related projects
 - **secure-auth** (`Node-Flow-io/secure-auth`): Next.js 16 secure login. Live: https://secure-auth-rosy-phi.vercel.app/login
 
 ## Open items
-- Enable GitHub Pages (Settings → Pages → `main`) and submit the sitemap to Google Search Console.
+- Deploy on Cloudflare Workers (see `docs/HOSTING-AND-EMAIL.md`) and submit the sitemap to Google Search Console.
+- Professional email needs a domain; until then the email field stays empty.
 - Fill `config.js` with real contact details.

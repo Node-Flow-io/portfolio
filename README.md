@@ -72,6 +72,8 @@ npm run dev                      # http://localhost:8787
 ```
 
 ### Deploy (Cloudflare Workers, static assets + API)
+Full steps, free subdomain and professional email: see `docs/HOSTING-AND-EMAIL.md`.
+
 1. Cloudflare dashboard → Workers & Pages → Create → Import this GitHub repo.
 2. Build command: `npm run build`, deploy command: `npx wrangler deploy`.
 3. Add the variables above, create a Turnstile widget for your domain, verify your domain in Resend.
