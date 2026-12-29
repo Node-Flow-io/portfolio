@@ -21,9 +21,14 @@ Static Arabic (RTL) portfolio: HTML, CSS, vanilla JS. No build step.
 - SEO: `sitemap.xml`, `robots.txt`, canonical URLs assume GitHub Pages at `https://node-flow-io.github.io/portfolio/`.
 - Plans: `docs/FREELANCE-ROADMAP.md`, `docs/FULLSTACK-ROADMAP.md`.
 - Hosting and email: `docs/HOSTING-AND-EMAIL.md`. Profile texts: `docs/PROFILE-TEXTS.md`.
-- Domain: owner has `aivorai.tech` (registered at Hostinger, mailbox `contact@aivorai.tech`). Chosen site address: `https://work.aivorai.tech`. Brand: Aivorai.
-  Not wired in code yet: `.tech` renewal may be expensive; owner is comparing renewal vs moving to Cloudflare or buying `aivorai.com`.
-  Before any DNS/nameserver change, list current Hostinger DNS records (MX for the mailbox!) and get the owner's OK.
+- Domain (checked in Hostinger, 2026-12-29): owner has `aivorai.tech`, registered at Hostinger, expires 2027-04-19,
+  auto-renew on at $63.99/yr (invoice due 2027-03-23). `aivorai.com` is taken. Brand: Aivorai.
+  Nameservers point to **Cloudflare**: all DNS lives in the owner's Cloudflare account, where `aivorai.tech` is already
+  added (his services site runs there on Cloudflare Pages). Chosen portfolio address: `https://work.aivorai.tech`
+  (a separate record; does not touch the services site or any email records).
+  No email plan on Hostinger: `contact@aivorai.tech` is not a working mailbox yet. Plan: Cloudflare Email Routing.
+  Renewal decision (keep at Hostinger vs transfer to Cloudflare Registrar) is pending, before 2027-03-23.
+  Never change existing DNS records or the services site without listing them and getting the owner's OK.
 - The build sets absolute URLs from `SITE_URL`; internal links are relative.
 - Contact form needs Cloudflare (Worker + Turnstile + Resend). Branch `dev/secure-contact-system` merges together with the move to Cloudflare.
 
@@ -32,5 +37,7 @@ Static Arabic (RTL) portfolio: HTML, CSS, vanilla JS. No build step.
 
 ## Open items
 - Deploy on Cloudflare Workers (see `docs/HOSTING-AND-EMAIL.md`) and submit the sitemap to Google Search Console.
-- Check in Hostinger: domain expiry date, renewal price, whether `contact@aivorai.tech` works. Then decide the domain and set `email` in `config.js`.
+- Set up Cloudflare Email Routing for `contact@aivorai.tech`, test it, then set `email` in `config.js` (CV email is also waiting for it).
+- Deploy the portfolio on `work.aivorai.tech` (Workers custom domain) with `SITE_URL=https://work.aivorai.tech/`.
+- Decide the domain renewal before 2027-03-23.
 - Fill `config.js` with real contact details.
