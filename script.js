@@ -40,7 +40,8 @@ const contacts = [
 ].filter(([key]) => site[key]);
 
 document.querySelectorAll('[data-contact-links]').forEach(box => {
-    contacts.forEach(([key, label, href]) => {
+    const exclude = (box.dataset.exclude || '').split(',');
+    contacts.filter(([key]) => !exclude.includes(key)).forEach(([key, label, href]) => {
         const a = document.createElement('a');
         a.href = href(site[key]);
         a.textContent = label;
@@ -48,18 +49,3 @@ document.querySelectorAll('[data-contact-links]').forEach(box => {
         box.appendChild(a);
     });
 });
-
-// 5. فورم التواصل: يجهّز رسالة واتساب بالتفاصيل
-const form = document.querySelector('[data-contact-form]');
-if (form) {
-    form.addEventListener('submit', e => {
-        e.preventDefault();
-        if (!site.whatsapp) {
-            form.querySelector('[data-form-note]').hidden = false;
-            return;
-        }
-        const d = new FormData(form);
-        const text = `مرحباً، أنا ${d.get('name')}\nنوع الموقع: ${d.get('type')}\n\n${d.get('message')}`;
-        window.open('https://wa.me/' + site.whatsapp + '?text=' + encodeURIComponent(text), '_blank', 'noopener');
-    });
-}

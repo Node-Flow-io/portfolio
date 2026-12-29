@@ -7,4 +7,6 @@ const SITE = {
     linkedin: "https://www.linkedin.com/in/ahmed-sabry-p7/",
     mostaql: "",    // TODO: رابط بروفايلك على مستقل
     upwork: "",     // TODO: رابط بروفايلك على Upwork
+    // Cloudflare Turnstile public site key (safe to expose). Empty = form shows WhatsApp only.
+    turnstileSiteKey: "", // TODO: من لوحة Cloudflare ← Turnstile
 };
