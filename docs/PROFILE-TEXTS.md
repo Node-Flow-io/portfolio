@@ -6,7 +6,7 @@ Based only on real, published work. Add experience only if it is true.
 - Portfolio: (add the workers.dev link after deploy)
 - GitHub: https://github.com/Node-Flow-io
 - Live project: https://secure-auth-rosy-phi.vercel.app/login
-- LinkedIn: https://www.linkedin.com/in/ahmed-sabry-p7/ (suggested new: `/in/ahmed-sabry-dev`)
+- LinkedIn: https://www.linkedin.com/in/ahmedsabry-fullstack/
 
 ## LinkedIn
 
