@@ -10,6 +10,7 @@ Read this first. It is the memory of this project between sessions.
 - End each task with a short "تذكير" (reminder) list of pending professional steps.
 
 ## Workflow
+- Pushing, opening PRs and merging on GitHub is done by the owner from his own Chrome. Sessions prepare local commits and say what is ready; they do not push.
 - One branch per task (`<topic>/<short-name>`), then a Pull Request to `main`.
 - Merge with **Rebase and merge**, then delete the branch.
 - Topics and prefixes: `design`, `content`, `dev`, `deploy`, `outreach` (see `docs/WORKSTREAMS.md`).
@@ -26,7 +27,9 @@ Static Arabic (RTL) portfolio: HTML, CSS, vanilla JS. No build step.
   Nameservers point to **Cloudflare**: all DNS lives in the owner's Cloudflare account, where `aivorai.tech` is already
   added (his services site runs there on Cloudflare Pages). Chosen portfolio address: `https://work.aivorai.tech`
   (a separate record; does not touch the services site or any email records).
-  No email plan on Hostinger: `contact@aivorai.tech` is not a working mailbox yet. Plan: Cloudflare Email Routing.
+  `contact@aivorai.tech` is not a working mailbox yet. Two options, undecided:
+  (a) free Hostinger business email offered on the domain page (not activated; its MX/SPF records must be added in Cloudflare DNS),
+  (b) Cloudflare Email Routing to the owner's Gmail.
   Renewal decision (keep at Hostinger vs transfer to Cloudflare Registrar) is pending, before 2027-03-23.
   Never change existing DNS records or the services site without listing them and getting the owner's OK.
 - The build sets absolute URLs from `SITE_URL`; internal links are relative.
@@ -37,7 +40,7 @@ Static Arabic (RTL) portfolio: HTML, CSS, vanilla JS. No build step.
 
 ## Open items
 - Deploy on Cloudflare Workers (see `docs/HOSTING-AND-EMAIL.md`) and submit the sitemap to Google Search Console.
-- Set up Cloudflare Email Routing for `contact@aivorai.tech`, test it, then set `email` in `config.js` (CV email is also waiting for it).
+- Choose Hostinger free email or Cloudflare Email Routing for `contact@aivorai.tech`, set it up, test it, then set `email` in `config.js` (CV email is also waiting for it).
 - Deploy the portfolio on `work.aivorai.tech` (Workers custom domain) with `SITE_URL=https://work.aivorai.tech/`.
 - Decide the domain renewal before 2027-03-23.
 - Fill `config.js` with real contact details.
